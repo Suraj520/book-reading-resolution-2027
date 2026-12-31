@@ -1,0 +1,2 @@
+# book-reading-resolution-2027
+Just like any one else that's not willing to catch up with fictional narratives of movies &amp; web series, As a millenial - I too, am moving forward with a NY resolution to read books as a favourite GenX, Boomer or Millenial past time prior digitisation blooming under GenZ and GenAlpha. Maybe Digital divide will increase in 2027
