@@ -33,3 +33,13 @@ Acts 10:34–35 – "God shows no partiality, but in every nation anyone who fea
 Romans 2:11 – "For God shows no partiality." ⁠
 Galatians 3:28 – "There is neither Jew nor Greek, there is neither slave nor free, there is no male and female, for you are all one in Christ Jesus." ⁠
 Leviticus 19:15 – "You shall do no injustice in court. ⁠ You shall not be partial to the poor or defer to the rich, but in righteousness shall you judge your neighbor."
+
+Quote of self after realising what people had to go through -
+
+Every flower or fruit alike person that belongs to the garden of heaven, if being weighed equally - should also be respected with emotions, ones that they shared in a timeline - present, past or future. Let no one deal a flower or fruit alike person bad, especially if they belong to the garden of heaven or book of life. Don't pluck them but don't forget to water and provide the necessary, often re-planting them if someone plucked them to become damaged. The one in heavens, is watching you for this
+
+Are you all not a person with a backup when it comes to emotion and thus cherish all your bonds besides one with parents or god ? I am that archetype of a person, I value person and a certain threshold of emotions of my past to any person after high school or such. Just in case, if one forgets what they are having , people often go into other person's fate to show that if you won't value - they will. 
+
+I'd not quote it as a cunning move by this generation but a smart move where they emphasize that they don't like to fill the beaker of emotions in their life as an adult with just one adult who'd have potential to mentally or physically fuck up a flower or fruit from garden of heaven, upon exit - so that they are of no use to friends or ex lovers or flings. 
+
+That shouldn't happen, right ? Imagine your marriage or relationship fucked up, you could have the audacity to sit with an ex, friend or lover over coffee and share. I love the song " Let it be by Beatles" - When broken hearted people start living, there will be an answer - let it be. Someone finds a proper partner straight away and other after fumbling on two partners, both are equally precious and capable in garden of heaven.
