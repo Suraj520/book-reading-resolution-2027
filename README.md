@@ -36,6 +36,8 @@ Leviticus 19:15 – "You shall do no injustice in court. ⁠ You shall not be pa
 
 #### Quote of self after realising what people had to go through -
 
+This ain't a quote from F.R.I.E.N.D.S, though - even if it looks like. I am a typical F.R.I.E.N.D.S guy in the garden of heaven
+
 Every flower or fruit alike person that belongs to the garden of heaven, if being weighed equally - should also be respected with emotions, ones that they shared in a timeline - present, past or future. Let no one deal a flower or fruit alike person bad, especially if they belong to the garden of heaven or book of life. Don't pluck them but don't forget to water and provide the necessary, often re-planting them if someone plucked them to become damaged. The one in heavens, is watching you for this
 
 Are you all not a person with a backup when it comes to emotion and thus cherish all your bonds besides one with parents or god ? I am that archetype of a person, I value person and a certain threshold of emotions of my past to any person after high school or such. Just in case, if one forgets what they are having , people often go into other person's fate to show that if you won't value - they will. 
