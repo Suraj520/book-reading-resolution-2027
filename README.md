@@ -9,26 +9,19 @@ After all to read is the biggest literary gift of the era - why not capitalise o
 
 2027 - Week 1 - Reading - Man's search for meaning.
 
-
-
 The following is from Rabbi Harold from Man's search for meaning by Victor Frank
-
-
-
-
 
 Quoted except which syncs so perfectly with self -
 
-
-
-It was then that I noticed a piece of marble lying on a table athome. When I asked my father about it, he explained that he hadfound it on the site where the National Socialists had burned downthe largest Viennese synagogue. He had taken the piece homebecause it was a part of the tablets on which the Ten Commandmentswere inscribed. One gilded Hebrew letter was engraved on the piece;my father explained that this letter stood for one of theCommandments. Eagerly I asked, “Which one is it?” He answered,“Honor thy father and thy mother that thy days may be long uponthe land.” At that moment I decided to stay with my father and mymother upon the land, and to let the American visa lapse.
+It was then that I noticed a piece of marble lying on a table athome. When I asked my father about it, he explained that he hadfound it on the site where the National Socialists had burned downthe largest Viennese synagogue. He had taken the piece home because it was a part of the tablets on which the Ten Commandmentswere inscribed. One gilded Hebrew letter was engraved on the piece;my father explained that this letter stood for one of theCommandments. Eagerly I asked, “Which one is it?” He answered,“Honor thy father and thy mother that thy days may be long uponthe land.” At that moment I decided to stay with my father and mymother upon the land, and to let the American visa lapse.
 
 #### Quote of self after realising what people had to go through - QOTD 1
 
 After reading some pages, I thought of adding one quote - kind of debrief in scenarios quoted in the book - The man's search for meaning
 
-```"You shall not differentiate between his creations or fruits that are hanging at similar distance, irrespective of the gender, color or equivalent"
-Found no direct reference except these```
+"You shall not differentiate between his creations or fruits that are hanging at similar distance, irrespective of the gender, color or equivalent"
+Found no direct reference except these
+
 - Deuteronomy 10:17 – "The Lord your God… shows no partiality and accepts no bribes." ⁠
 - Acts 10:34–35 – "God shows no partiality, but in every nation anyone who fears him and does what is right is acceptable to him." ⁠
 - Romans 2:11 – "For God shows no partiality." ⁠
