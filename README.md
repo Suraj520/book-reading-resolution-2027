@@ -34,7 +34,7 @@ Romans 2:11 – "For God shows no partiality." ⁠
 Galatians 3:28 – "There is neither Jew nor Greek, there is neither slave nor free, there is no male and female, for you are all one in Christ Jesus." ⁠
 Leviticus 19:15 – "You shall do no injustice in court. ⁠ You shall not be partial to the poor or defer to the rich, but in righteousness shall you judge your neighbor."
 
-Quote of self after realising what people had to go through -
+#### Quote of self after realising what people had to go through -
 
 Every flower or fruit alike person that belongs to the garden of heaven, if being weighed equally - should also be respected with emotions, ones that they shared in a timeline - present, past or future. Let no one deal a flower or fruit alike person bad, especially if they belong to the garden of heaven or book of life. Don't pluck them but don't forget to water and provide the necessary, often re-planting them if someone plucked them to become damaged. The one in heavens, is watching you for this
 
