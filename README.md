@@ -27,13 +27,13 @@ It was then that I noticed a piece of marble lying on a table athome. When I ask
 
 After reading some pages, I thought of adding one quote - kind of debrief in scenarios quoted in the book - The man's search for meaning
 
-"You shall not differentiate between his creations or fruits that are hanging at similar distance, irrespective of the gender, color or equivalent"
-Found no direct reference except these
-Deuteronomy 10:17 – "The Lord your God… shows no partiality and accepts no bribes." ⁠
-Acts 10:34–35 – "God shows no partiality, but in every nation anyone who fears him and does what is right is acceptable to him." ⁠
-Romans 2:11 – "For God shows no partiality." ⁠
-Galatians 3:28 – "There is neither Jew nor Greek, there is neither slave nor free, there is no male and female, for you are all one in Christ Jesus." ⁠
-Leviticus 19:15 – "You shall do no injustice in court. ⁠ You shall not be partial to the poor or defer to the rich, but in righteousness shall you judge your neighbor."
+```"You shall not differentiate between his creations or fruits that are hanging at similar distance, irrespective of the gender, color or equivalent"
+Found no direct reference except these```
+- Deuteronomy 10:17 – "The Lord your God… shows no partiality and accepts no bribes." ⁠
+- Acts 10:34–35 – "God shows no partiality, but in every nation anyone who fears him and does what is right is acceptable to him." ⁠
+- Romans 2:11 – "For God shows no partiality." ⁠
+- Galatians 3:28 – "There is neither Jew nor Greek, there is neither slave nor free, there is no male and female, for you are all one in Christ Jesus." ⁠
+- Leviticus 19:15 – "You shall do no injustice in court. ⁠ You shall not be partial to the poor or defer to the rich, but in righteousness shall you judge your neighbor."
 
 #### Quote of self after realising what people had to go through - QOTD 2
 
