@@ -39,3 +39,15 @@ Are you all not a person with a backup when it comes to emotion and thus cherish
 I'd not quote it as a cunning move by this generation but a smart move where they emphasize that they don't like to fill the beaker of emotions in their life as an adult with just one adult who'd have potential to mentally or physically fuck up a flower or fruit from garden of heaven, upon exit - so that they are of no use to friends or ex lovers or flings. 
 
 That shouldn't happen, right ? Imagine your marriage or relationship fucked up, you could have the audacity to sit with an ex, friend or lover over coffee and share. I love the song " Let it be by Beatles" - When broken hearted people start living, there will be an answer - let it be. Someone finds a proper partner straight away and other after fumbling on two partners, both are equally precious and capable in garden of heaven.
+
+
+#### QOTD 3
+
+**Prison or Death ?**
+
+The book sometimes makes us believe as to whether a prison is better, as to correct the mistakes in self pointed by others in a facility as harsh as a concentration camp or just believe that death is the ultimate resolve or escape ? I stick by the former idea of being a prisoner, since to be in a prison for a mistake is to acknowledge that hell exists of people who defy the word of true heavens and preach something else. 
+
+
+As a person who went to hell simulation with spirit of Archangel, I believe that hell is a place where people have to live to correct and become a better or much useful person for someone, instead of just finding an escape like death. Lucifer alike beings were rightly challenged or rebuked by Archangels, every time to convince people that hell is not a deserving place for this mortal body but only death. A life in a concentration camp teaches one to understand the higher order of the world mandated beyond false narratives and thus take the session as a trial to become a better being. If you are a being that can correct yourself with feedback or upon being rebuked, you will move to the hell acknowledging that the path to the heaven feels like hell and the path to the hell feels like heaven.
+
+![hell](hell.jpeg)
